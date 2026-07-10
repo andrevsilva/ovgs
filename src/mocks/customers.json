@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cli-001",
+    "name": "Distribuidora Atlas Ltda",
+    "document": "12.345.678/0001-90",
+    "email": "contato@atlasdist.com.br",
+    "authorizedTransportTypes": ["tt-001", "tt-002"],
+    "createdAt": "2026-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "cli-002",
+    "name": "Mercado Bom Preco S.A.",
+    "document": "98.765.432/0001-10",
+    "email": "compras@bompreco.com.br",
+    "authorizedTransportTypes": ["tt-001", "tt-003"],
+    "createdAt": "2026-02-05T13:30:00.000Z"
+  },
+  {
+    "id": "cli-003",
+    "name": "Construtora Horizonte",
+    "document": "11.222.333/0001-44",
+    "email": "logistica@horizonteconstrutora.com.br",
+    "authorizedTransportTypes": ["tt-002"],
+    "createdAt": "2026-03-01T10:15:00.000Z"
+  }
+]

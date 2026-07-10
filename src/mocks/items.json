@@ -1,0 +1,7 @@
+[
+  { "id": "item-001", "sku": "SKU-0001", "name": "Cimento CP-II 50kg", "unit": "saco", "unitPrice": 32.5 },
+  { "id": "item-002", "sku": "SKU-0002", "name": "Vergalhao CA-50 10mm", "unit": "barra", "unitPrice": 45.9 },
+  { "id": "item-003", "sku": "SKU-0003", "name": "Areia media lavada", "unit": "m3", "unitPrice": 89.0 },
+  { "id": "item-004", "sku": "SKU-0004", "name": "Bloco de concreto 14x19x39", "unit": "unidade", "unitPrice": 3.2 },
+  { "id": "item-005", "sku": "SKU-0005", "name": "Tinta acrilica 18L", "unit": "lata", "unitPrice": 210.0 }
+]

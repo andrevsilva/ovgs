@@ -1,0 +1,5 @@
+[
+  { "id": "tt-001", "name": "Caminhao", "description": "Caminhao toco/truck", "active": true },
+  { "id": "tt-002", "name": "Carreta", "description": "Carreta de longo curso", "active": true },
+  { "id": "tt-003", "name": "Bi-truck", "description": "Bi-truck para cargas medias", "active": true }
+]
